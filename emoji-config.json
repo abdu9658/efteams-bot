@@ -1,0 +1,22 @@
+{
+  "_qollanma": "Har bir 'null' o'rniga o'zingizning custom_emoji_id qiymatingizni yozing. ID'larni olish uchun botga /getemoji buyrug'ini yuboring va namunadagi postni (yoki istalgan custom emoji bor xabarni) botga forward qiling — bot har bir emoji uchun ID'sini qaytaradi.",
+
+  "digitGreen": {
+    "0": null, "1": null, "2": null, "3": null, "4": null,
+    "5": null, "6": null, "7": null, "8": null, "9": null
+  },
+  "digitRed": {
+    "0": null, "1": null, "2": null, "3": null, "4": null,
+    "5": null, "6": null, "7": null, "8": null, "9": null
+  },
+  "digitGold": {
+    "0": null, "1": null, "2": null, "3": null, "4": null,
+    "5": null, "6": null, "7": null, "8": null, "9": null
+  },
+
+  "vsIcon": null,
+  "motmIcon": null,
+  "creatorBadge": null,
+  "adminBadge": null,
+  "communityLogo": null
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Post yasash</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Post yasash</h1>
+
+    <section>
+      <label>Hashtaglar (vergul bilan ajrating)</label>
+      <input type="text" id="hashtags" placeholder="#GLOBALEFTEAMS, #RATING" />
+    </section>
+
+    <section class="row">
+      <div>
+        <label>1-jamoa</label>
+        <input type="text" id="team1" placeholder="NAVBAHOR" />
+      </div>
+      <div class="score">
+        <label>Hisob</label>
+        <input type="text" id="score1" placeholder="6" maxlength="2" />
+      </div>
+      <div class="score">
+        <label>Hisob</label>
+        <input type="text" id="score2" placeholder="1" maxlength="2" />
+      </div>
+      <div>
+        <label>2-jamoa</label>
+        <input type="text" id="team2" placeholder="VEGA" />
+      </div>
+    </section>
+
+    <section>
+      <label>O'yinlar (o'yinchi 1 🆚 o'yinchi 2) — @ belgisiz kiriting</label>
+      <div id="pairsList"></div>
+      <button type="button" class="add-btn" onclick="addPair()">+ O'yin qo'shish</button>
+    </section>
+
+    <section>
+      <label>🏅 MVP (username, @ belgisiz)</label>
+      <input type="text" id="mvp" placeholder="ef_nuri" />
+    </section>
+
+    <section>
+      <label>✅ Rag'batlantirilganlar</label>
+      <div id="recommendedList"></div>
+      <button type="button" class="add-btn" onclick="addRecommended()">+ Qo'shish</button>
+    </section>
+
+    <section>
+      <label>TEAMGA QO'SHILISH UCHUN kontaktlar</label>
+      <div id="joinList"></div>
+      <button type="button" class="add-btn" onclick="addJoin()">+ Qo'shish</button>
+    </section>
+
+    <section>
+      <label>Jamoa boshqaruvchilari (CREATOR / ADMIN)</label>
+      <div id="staffList"></div>
+      <button type="button" class="add-btn" onclick="addStaff()">+ Qo'shish</button>
+    </section>
+
+    <section>
+      <label>🌐 Kanal username (@ belgisiz)</label>
+      <input type="text" id="channelUsername" placeholder="efc_Navbahor" />
+    </section>
+
+    <section>
+      <label>Rasm URL (ixtiyoriy)</label>
+      <input type="text" id="photoUrl" placeholder="https://..." />
+    </section>
+
+    <section>
+      <label>Stiker ID (ixtiyoriy — Premium/oddiy stiker post ostidan yuboriladi)</label>
+      <input type="text" id="stickerFileId" placeholder="CAACAgIAAxk..." />
+      <div class="hint">Stiker ID olish uchun botga istalgan stikerni yuboring — bot uni sizga qaytaradi.</div>
+    </section>
+
+    <div class="preview-box">
+      <label>Ko'rinishi:</label>
+      <pre id="preview"></pre>
+    </div>
+
+    <button type="button" id="submitBtn" class="submit-btn" onclick="publish()">🚀 Kanalga chop etish</button>
+    <div id="statusMsg"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

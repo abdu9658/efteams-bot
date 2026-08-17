@@ -1,0 +1,14 @@
+{
+  "name": "efteams-post-bot",
+  "version": "1.0.0",
+  "description": "Telegram Mini App orqali kanalga post yasab beruvchi bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
